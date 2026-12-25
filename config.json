@@ -1,0 +1,31 @@
+{
+    "title": "【纽约官方卡网 收藏不迷路】",
+    "headline": "欢迎光临奶龙之神小店",
+    "subtitle": "你好，建议收藏备用。",
+    "image": "assets/tx.jpg",
+    "theme": "night",
+    "snow_enabled": true,
+    "snow_density": "high",
+    "statement_enabled": false,
+    "statement_title": "访问声明",
+    "statement_content": "本站仅作为入口引导使用，请认准页面信息后再继续访问。",
+    "statement_button": "我已知晓",
+    "links": [
+        {
+            "text": "纽约卡网点我",
+            "url": "https://8.xesgl.cn/shop/BOG0WGZT"
+        },
+        {
+            "text": "纽约下载点我",
+            "url": "https://wwbvl.lanzoul.com/b01gigxwad"
+        }
+    ],
+    "music": {
+        "source": "upload",
+        "file": "assets/bgm.mp3",
+        "netease_id": "",
+        "autoplay": true,
+        "loop": true
+    },
+    "updated_at": "2026-12-14T16:32:28+08:00"
+}

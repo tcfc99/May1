@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>【纽约官方卡网 收藏不迷路】</title>
+  <meta name="description" content="店铺引导页">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f6f7;
+      --panel: #ffffff;
+      --text: #1b1d21;
+      --muted: #6b7280;
+      --line: #dedfe3;
+      --brand: #d92626;
+      --brand-dark: #b91f1f;
+      --cover-a: #22252b;
+      --cover-b: #353941;
+      --button-bg: #1b1d21;
+      --button-text: #ffffff;
+      --button-border: transparent;
+      --glow-a: rgba(47, 111, 237, .10);
+      --glow-b: rgba(217, 38, 38, .10);
+      --shadow: 0 18px 50px rgba(21, 24, 31, .10);
+    }
+
+    body[data-theme="clean"] {
+      --bg: #eef1f5;
+      --panel: rgba(255, 255, 255, .94);
+      --text: #20242a;
+      --muted: #69727f;
+      --line: #e2e6ec;
+      --brand: #2f6fed;
+      --brand-dark: #2457bd;
+      --cover-a: #2f6fed;
+      --cover-b: #6c8ff6;
+      --button-bg: #ffffff;
+      --button-text: #20242a;
+      --button-border: #e2e6ec;
+      --glow-a: rgba(47, 111, 237, .16);
+      --glow-b: rgba(42, 184, 152, .10);
+      --shadow: 0 22px 70px rgba(31, 45, 72, .16);
+    }
+
+    body[data-theme="ink"] {
+      color-scheme: dark;
+      --bg: #111317;
+      --panel: #1a1d23;
+      --text: #f3f4f6;
+      --muted: #b4bac4;
+      --line: #2d323b;
+      --brand: #f04438;
+      --brand-dark: #d92d20;
+      --cover-a: #060708;
+      --cover-b: #282d36;
+      --button-bg: #f3f4f6;
+      --button-text: #111317;
+      --button-border: transparent;
+      --glow-a: rgba(240, 68, 56, .16);
+      --glow-b: rgba(255, 255, 255, .07);
+      --shadow: 0 18px 50px rgba(0, 0, 0, .28);
+    }
+
+    body[data-theme="warm"] {
+      --bg: #fff7ef;
+      --panel: #fffdf9;
+      --text: #2d211b;
+      --muted: #806a5c;
+      --line: #ead9c9;
+      --brand: #c44a2c;
+      --brand-dark: #9f3822;
+      --cover-a: #5a271a;
+      --cover-b: #d96b3c;
+      --button-bg: #2d211b;
+      --button-text: #fffaf5;
+      --button-border: transparent;
+      --glow-a: rgba(196, 74, 44, .12);
+      --glow-b: rgba(255, 184, 107, .16);
+    }
+
+    body[data-theme="mint"] {
+      --bg: #eef8f3;
+      --panel: #ffffff;
+      --text: #153128;
+      --muted: #5c766c;
+      --line: #cde2d8;
+      --brand: #167a5b;
+      --brand-dark: #106147;
+      --cover-a: #123d31;
+      --cover-b: #1f9b72;
+      --button-bg: #153128;
+      --button-text: #ffffff;
+      --button-border: transparent;
+      --glow-a: rgba(22, 122, 91, .16);
+      --glow-b: rgba(118, 211, 174, .14);
+    }
+
+    body[data-theme="night"] {
+      color-scheme: dark;
+      --bg: #101728;
+      --panel: #182236;
+      --text: #f7f7fb;
+      --muted: #b8c0d0;
+      --line: #2b3851;
+      --brand: #d6a84f;
+      --brand-dark: #b98b36;
+      --cover-a: #07101f;
+      --cover-b: #263b5f;
+      --button-bg: #d6a84f;
+      --button-text: #111827;
+      --button-border: transparent;
+      --glow-a: rgba(214, 168, 79, .15);
+      --glow-b: rgba(80, 125, 190, .14);
+      --shadow: 0 18px 60px rgba(0, 0, 0, .32);
+    }
+
+    body[data-theme="ocean"] {
+      --bg: #edf7fb;
+      --panel: rgba(255, 255, 255, .95);
+      --text: #102b3d;
+      --muted: #5c7280;
+      --line: #d4e7ef;
+      --brand: #0f88b8;
+      --brand-dark: #0b6d94;
+      --cover-a: #0b5f89;
+      --cover-b: #23a6d5;
+      --button-bg: #ffffff;
+      --button-text: #102b3d;
+      --button-border: #d4e7ef;
+      --glow-a: rgba(35, 166, 213, .18);
+      --glow-b: rgba(30, 196, 170, .13);
+      --shadow: 0 22px 70px rgba(15, 88, 123, .14);
+    }
+
+    body[data-theme="rose"] {
+      --bg: #fff3f5;
+      --panel: #fffefe;
+      --text: #341923;
+      --muted: #85616c;
+      --line: #f0d4dc;
+      --brand: #d63d67;
+      --brand-dark: #ad2f51;
+      --cover-a: #8f2440;
+      --cover-b: #e7678b;
+      --button-bg: #ffffff;
+      --button-text: #341923;
+      --button-border: #f0d4dc;
+      --glow-a: rgba(214, 61, 103, .16);
+      --glow-b: rgba(255, 188, 197, .22);
+      --shadow: 0 22px 70px rgba(130, 35, 63, .13);
+    }
+
+    body[data-theme="graphite"] {
+      color-scheme: dark;
+      --bg: #15181d;
+      --panel: #20242b;
+      --text: #f5f7fa;
+      --muted: #aeb6c2;
+      --line: #343a44;
+      --brand: #7aa7ff;
+      --brand-dark: #5e86d8;
+      --cover-a: #11151c;
+      --cover-b: #3a4658;
+      --button-bg: #2a3039;
+      --button-text: #f5f7fa;
+      --button-border: #3b4350;
+      --glow-a: rgba(122, 167, 255, .16);
+      --glow-b: rgba(255, 255, 255, .06);
+      --shadow: 0 22px 70px rgba(0, 0, 0, .34);
+    }
+
+    body[data-theme="frost"] {
+      --bg: #f3f8ff;
+      --panel: rgba(255, 255, 255, .86);
+      --text: #162236;
+      --muted: #66758b;
+      --line: #dce8f7;
+      --brand: #4d82d9;
+      --brand-dark: #3968b1;
+      --cover-a: #6d9fe7;
+      --cover-b: #d8e8ff;
+      --button-bg: rgba(255, 255, 255, .88);
+      --button-text: #162236;
+      --button-border: #dce8f7;
+      --glow-a: rgba(109, 159, 231, .18);
+      --glow-b: rgba(255, 255, 255, .55);
+      --shadow: 0 22px 70px rgba(59, 96, 140, .14);
+    }
+
+    body[data-theme="ruby"] {
+      --bg: #fff5f2;
+      --panel: #fffdfc;
+      --text: #301d18;
+      --muted: #7c645d;
+      --line: #efd8d0;
+      --brand: #c83232;
+      --brand-dark: #a82727;
+      --cover-a: #6f1d1d;
+      --cover-b: #d94b3d;
+      --button-bg: #301d18;
+      --button-text: #ffffff;
+      --button-border: transparent;
+      --glow-a: rgba(200, 50, 50, .14);
+      --glow-b: rgba(255, 150, 120, .16);
+      --shadow: 0 22px 70px rgba(125, 47, 37, .13);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 10%, var(--glow-a), transparent 30vw),
+        radial-gradient(circle at 84% 20%, var(--glow-b), transparent 26vw),
+        var(--bg);
+      color: var(--text);
+      transition: background .18s ease, color .18s ease;
+    }
+
+    .effect-canvas {
+      position: fixed;
+      inset: 0;
+      display: none;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    body[data-effect="snow"] .effect-canvas {
+      display: block;
+    }
+
+    .page {
+      position: relative;
+      z-index: 10;
+      width: min(92vw, 500px);
+      margin: 0 auto;
+      min-height: 100vh;
+      padding: 40px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .shop-card {
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: visible;
+    }
+
+    .cover {
+      position: relative;
+      min-height: 116px;
+      background: linear-gradient(135deg, var(--cover-a) 0%, var(--cover-b) 100%);
+      border-bottom: 4px solid var(--brand);
+      border-radius: 20px 20px 0 0;
+      overflow: hidden;
+    }
+
+    .cover::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(255, 255, 255, .22), transparent 36%),
+        radial-gradient(circle at 82% 22%, rgba(255, 255, 255, .18), transparent 24%);
+    }
+
+    .profile {
+      position: relative;
+      z-index: 2;
+      padding: 0 28px 30px;
+      text-align: center;
+    }
+
+    .avatar-wrap {
+      width: 124px;
+      height: 124px;
+      margin: -64px auto 18px;
+      border-radius: 50%;
+      border: 5px solid var(--panel);
+      background: #eceef2;
+      overflow: hidden;
+      position: relative;
+      z-index: 3;
+      box-shadow: 0 10px 28px rgba(21, 24, 31, .18);
+    }
+
+    .avatar-wrap img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.28;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--text);
+    }
+
+    .hint {
+      margin: 9px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+    }
+
+    .links {
+      list-style: none;
+      margin: 24px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .links a {
+      display: block;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: var(--button-bg);
+      color: var(--button-text);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.2;
+      border: 1px solid var(--button-border);
+      box-shadow: 0 8px 22px rgba(21, 24, 31, .06);
+      transition: background .16s ease, color .16s ease, border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+    }
+
+    .links a:hover,
+    .links a:focus-visible {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(21, 24, 31, .12);
+      outline: none;
+    }
+
+    body[data-theme="clean"] .shop-card,
+    body[data-theme="frost"] .shop-card {
+      backdrop-filter: blur(16px);
+    }
+
+    body[data-theme="clean"] .cover {
+      min-height: 92px;
+      border-bottom: 0;
+    }
+
+    body[data-theme="clean"] .avatar-wrap {
+      width: 118px;
+      height: 118px;
+      margin-top: -50px;
+      box-shadow: 0 14px 34px rgba(47, 111, 237, .22);
+    }
+
+    body[data-theme="clean"] .links {
+      gap: 10px;
+    }
+
+    body[data-theme="clean"] .links a {
+      box-shadow: 0 8px 22px rgba(31, 45, 72, .07);
+    }
+
+    .music-toggle {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 20;
+      min-height: 38px;
+      padding: 9px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      color: var(--text);
+      box-shadow: 0 12px 30px rgba(20, 24, 31, .14);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .music-toggle:hover,
+    .music-toggle:focus-visible {
+      border-color: var(--brand);
+      outline: none;
+    }
+
+    .footer {
+      margin-top: 18px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .statement-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      background: rgba(15, 18, 24, .48);
+    }
+
+    .statement-mask.is-open {
+      display: flex;
+    }
+
+    .statement-box {
+      width: min(92vw, 430px);
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--text);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, .24);
+      padding: 22px;
+    }
+
+    .statement-box h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    .statement-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+    }
+
+    .statement-box button {
+      width: 100%;
+      margin-top: 18px;
+      min-height: 42px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--button-bg);
+      color: var(--button-text);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .statement-box button:hover,
+    .statement-box button:focus-visible {
+      background: var(--brand);
+      color: #fff;
+      outline: none;
+    }
+
+    @media (max-width: 420px) {
+      .page {
+        width: min(94vw, 420px);
+        min-height: auto;
+        padding-top: 28px;
+        padding-bottom: 72px;
+        justify-content: flex-start;
+      }
+
+      .profile {
+        padding: 0 18px 24px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .links a {
+        padding: 13px 15px;
+      }
+
+      .music-toggle {
+        right: 12px;
+        bottom: 12px;
+      }
+    }
+  </style>
+</head>
+<body data-theme="night" data-effect="none">
+  <canvas class="effect-canvas" data-effect-canvas aria-hidden="true"></canvas>
+  <main class="page">
+    <section class="shop-card" aria-label="店铺入口">
+      <div class="cover"></div>
+      <div class="profile">
+        <div class="avatar-wrap">
+          <img data-bind="image" src="assets/tx.jpg" alt="店铺图片" onerror="this.style.display='none'">
+        </div>
+        <h1 data-bind="headline">欢迎光临奶龙之神小店</h1>
+        <p class="hint" data-bind="subtitle">你好，建议收藏备用。</p>
+        <ul class="links" data-bind="links">
+            <!-- HT_LINKS_START -->
+            <li><a target="_blank" rel="noopener noreferrer" href="https://8.xesgl.cn/shop/BOG0WGZT">纽约卡网点我</a></li>
+            <li><a target="_blank" rel="noopener noreferrer" href="https://wwbvl.lanzoul.com/b01gigxwad">纽约下载点我</a></li>
+            <!-- HT_LINKS_END -->
+        </ul>
+      </div>
+    </section>
+    <div class="footer">By 368shenger</div>
+  </main>
+
+  <button class="music-toggle" type="button" data-music-toggle hidden>播放音乐</button>
+  <audio data-music-player preload="none"></audio>
+
+  <div class="statement-mask" data-statement hidden>
+    <section class="statement-box" role="dialog" aria-modal="true" aria-labelledby="statementTitle">
+      <h2 id="statementTitle" data-bind="statement-title">访问声明</h2>
+      <p data-bind="statement-content">本站仅作为入口引导使用，请认准页面信息后再继续访问。</p>
+      <button type="button" data-statement-close data-bind="statement-button">我已知晓</button>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var defaults = {
+        title: '【收藏不迷路】',
+        headline: '欢迎光临小店',
+        subtitle: '常用入口都在这里，建议收藏备用。',
+        image: 'assets/tx.jpg',
+        theme: 'clean',
+        snow_enabled: false,
+        snow_density: 'medium',
+        statement_enabled: false,
+        statement_title: '访问声明',
+        statement_content: '本站仅作为入口引导使用，请认准页面信息后再继续访问。',
+        statement_button: '我已知晓',
+        links: [],
+        music: {
+          source: 'none',
+          file: '',
+          netease_id: '',
+          autoplay: true,
+          loop: true
+        }
+      };
+
+      var configUrl = 'config.json?v=' + Date.now();
+      var titleNode = document.querySelector('title');
+      var headlineNode = document.querySelector('[data-bind="headline"]');
+      var subtitleNode = document.querySelector('[data-bind="subtitle"]');
+      var imageNode = document.querySelector('[data-bind="image"]');
+      var linksNode = document.querySelector('[data-bind="links"]');
+      var statementNode = document.querySelector('[data-statement]');
+      var statementTitleNode = document.querySelector('[data-bind="statement-title"]');
+      var statementContentNode = document.querySelector('[data-bind="statement-content"]');
+      var statementButtonNode = document.querySelector('[data-bind="statement-button"]');
+      var statementCloseNode = document.querySelector('[data-statement-close]');
+      var canvas = document.querySelector('[data-effect-canvas]');
+      var musicPlayer = document.querySelector('[data-music-player]');
+      var musicToggle = document.querySelector('[data-music-toggle]');
+      var snowFrame = 0;
+      var snowCleanup = null;
+
+      function mergeConfig(config) {
+        config = config && typeof config === 'object' ? config : {};
+        var music = config.music && typeof config.music === 'object' ? config.music : {};
+        return Object.assign({}, defaults, config, {
+          music: Object.assign({}, defaults.music, music)
+        });
+      }
+
+      function isHttpUrl(value) {
+        return /^https?:\/\//i.test(String(value || '').trim());
+      }
+
+      function allowedTheme(value) {
+        return ['clean', 'classic', 'ink', 'warm', 'mint', 'night', 'ocean', 'rose', 'graphite', 'frost', 'ruby'].indexOf(value) >= 0 ? value : 'clean';
+      }
+
+      function applyLinks(links) {
+        if (!Array.isArray(links) || !links.length || !linksNode) return;
+        linksNode.innerHTML = '';
+
+        links.forEach(function (item) {
+          if (!item || !item.text || !isHttpUrl(item.url)) return;
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.href = item.url;
+          a.textContent = item.text;
+          li.appendChild(a);
+          linksNode.appendChild(li);
+        });
+      }
+
+      function snowCount(density) {
+        var base = density === 'high' ? 110 : density === 'low' ? 36 : 70;
+        return window.innerWidth < 520 ? Math.round(base * .55) : base;
+      }
+
+      function stopSnow() {
+        document.body.setAttribute('data-effect', 'none');
+        if (snowFrame) cancelAnimationFrame(snowFrame);
+        snowFrame = 0;
+        if (snowCleanup) snowCleanup();
+        snowCleanup = null;
+      }
+
+      function startSnow(density) {
+        if (!canvas) return;
+        stopSnow();
+        document.body.setAttribute('data-effect', 'snow');
+
+        var ctx = canvas.getContext('2d');
+        var width = 0;
+        var height = 0;
+        var flakes = [];
+
+        function resetFlake(flake, firstRun) {
+          flake.x = Math.random() * width;
+          flake.y = firstRun ? Math.random() * height : -12;
+          flake.r = 1.2 + Math.random() * 3.6;
+          flake.speed = .45 + Math.random() * 1.35;
+          flake.drift = -.35 + Math.random() * .7;
+          flake.alpha = .45 + Math.random() * .45;
+        }
+
+        function resize() {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+          flakes = new Array(snowCount(density)).fill(0).map(function () {
+            var flake = {};
+            resetFlake(flake, true);
+            return flake;
+          });
+        }
+
+        function draw() {
+          ctx.clearRect(0, 0, width, height);
+          ctx.fillStyle = '#fff';
+
+          flakes.forEach(function (flake) {
+            ctx.globalAlpha = flake.alpha;
+            ctx.beginPath();
+            ctx.arc(flake.x, flake.y, flake.r, 0, Math.PI * 2);
+            ctx.fill();
+
+            flake.x += flake.drift;
+            flake.y += flake.speed;
+
+            if (flake.y > height + 12 || flake.x < -20 || flake.x > width + 20) {
+              resetFlake(flake, false);
+            }
+          });
+
+          ctx.globalAlpha = 1;
+          snowFrame = requestAnimationFrame(draw);
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+        snowCleanup = function () {
+          window.removeEventListener('resize', resize);
+          ctx.clearRect(0, 0, width, height);
+        };
+        draw();
+      }
+
+      function musicSource(music) {
+        if (!music || music.source === 'none') return '';
+
+        if (music.source === 'upload' && music.file) {
+          return music.file;
+        }
+
+        if (music.source === 'netease' && /^\d+$/.test(String(music.netease_id || ''))) {
+          return 'https://music.163.com/song/media/outer/url?id=' + encodeURIComponent(music.netease_id) + '.mp3';
+        }
+
+        return '';
+      }
+
+      function showMusicButton(text) {
+        if (!musicToggle) return;
+        musicToggle.hidden = false;
+        musicToggle.textContent = text;
+      }
+
+      function setupMusic(music, updatedAt) {
+        if (!musicPlayer || !musicToggle) return;
+
+        var src = musicSource(music);
+        if (!src) {
+          musicPlayer.removeAttribute('src');
+          musicToggle.hidden = true;
+          return;
+        }
+
+        if (music.source === 'upload') {
+          src += '?v=' + encodeURIComponent(updatedAt || Date.now());
+        }
+
+        musicPlayer.src = src;
+        musicPlayer.loop = music.loop !== false;
+        musicPlayer.volume = .72;
+        showMusicButton('播放音乐');
+
+        function syncButton() {
+          showMusicButton(musicPlayer.paused ? '播放音乐' : '暂停音乐');
+        }
+
+        function playMusic() {
+          return musicPlayer.play().then(syncButton).catch(function () {
+            showMusicButton('播放音乐');
+          });
+        }
+
+        musicToggle.addEventListener('click', function (event) {
+          event.stopPropagation();
+          if (musicPlayer.paused) {
+            playMusic();
+          } else {
+            musicPlayer.pause();
+            syncButton();
+          }
+        });
+
+        document.addEventListener('click', function once() {
+          document.removeEventListener('click', once);
+          if (music.autoplay !== false && musicPlayer.paused) playMusic();
+        });
+
+        if (music.autoplay !== false) {
+          playMusic();
+        }
+      }
+
+      function setupStatement(config) {
+        if (!statementNode) return;
+
+        if (!config.statement_enabled) {
+          statementNode.hidden = true;
+          statementNode.classList.remove('is-open');
+          return;
+        }
+
+        if (statementTitleNode) statementTitleNode.textContent = config.statement_title || defaults.statement_title;
+        if (statementContentNode) statementContentNode.textContent = config.statement_content || defaults.statement_content;
+        if (statementButtonNode) statementButtonNode.textContent = config.statement_button || defaults.statement_button;
+
+        statementNode.hidden = false;
+        statementNode.classList.add('is-open');
+
+        if (statementCloseNode) {
+          statementCloseNode.addEventListener('click', function () {
+            statementNode.classList.remove('is-open');
+            statementNode.hidden = true;
+          });
+        }
+      }
+
+      function applyConfig(rawConfig) {
+        var config = mergeConfig(rawConfig);
+        var theme = allowedTheme(config.theme);
+        document.body.setAttribute('data-theme', theme);
+
+        if (config.title) {
+          document.title = config.title;
+          if (titleNode) titleNode.textContent = config.title;
+        }
+
+        if (config.headline && headlineNode) {
+          headlineNode.textContent = config.headline;
+        }
+
+        if (subtitleNode) {
+          subtitleNode.textContent = config.subtitle || defaults.subtitle;
+        }
+
+        if (config.image && imageNode) {
+          imageNode.style.display = '';
+          imageNode.src = config.image + '?v=' + encodeURIComponent(config.updated_at || Date.now());
+        }
+
+        applyLinks(config.links);
+
+        if (config.snow_enabled) {
+          startSnow(config.snow_density);
+        } else {
+          stopSnow();
+        }
+
+        setupMusic(config.music, config.updated_at);
+        setupStatement(config);
+      }
+
+      function recordVisit() {
+        var url = 'ht/track.php';
+        try {
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon(url, new Blob(['1'], { type: 'text/plain' }));
+            return;
+          }
+        } catch (error) {}
+
+        try {
+          fetch(url, { method: 'POST', cache: 'no-store', keepalive: true }).catch(function () {});
+        } catch (error) {}
+      }
+
+      fetch(configUrl, { cache: 'no-store' })
+        .then(function (response) {
+          if (!response.ok) throw new Error('config not found');
+          return response.json();
+        })
+        .then(applyConfig)
+        .catch(function () {
+          applyConfig(defaults);
+        });
+
+      recordVisit();
+    }());
+  </script>
+</body>
+</html>
