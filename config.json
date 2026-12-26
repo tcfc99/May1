@@ -1,6 +1,6 @@
 {
-    "title": "【纽约官方卡网 收藏不迷路】",
-    "headline": "欢迎光临奶龙之神小店",
+    "title": "【止痛药官方卡网 收藏不迷路】",
+    "headline": "欢迎光临风辰小店",
     "subtitle": "你好，建议收藏备用。",
     "image": "assets/tx.jpg",
     "theme": "night",
@@ -12,13 +12,17 @@
     "statement_button": "我已知晓",
     "links": [
         {
-            "text": "纽约卡网点我",
+            "text": "止痛药卡网点我",
             "url": "https://8.xesgl.cn/shop/BOG0WGZT"
         },
         {
-            "text": "纽约下载点我",
+            "text": "官方频道点我",
             "url": "https://wwbvl.lanzoul.com/b01gigxwad"
-        }
+        },
+        {
+            "text": "售后点我",
+            "url": "https://wwbvl.lanzoul.com/b01gigxwad"
+        },
     ],
     "music": {
         "source": "upload",
